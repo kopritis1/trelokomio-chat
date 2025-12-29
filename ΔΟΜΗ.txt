@@ -1,0 +1,13 @@
+trelokomio-chat/
+│
+├── app.py
+├── requirements.txt
+├── start.sh
+│
+├── templates/
+│   ├── login.html
+│   └── chat.html
+│
+└── static/
+    ├── style.css
+    └── chat.js

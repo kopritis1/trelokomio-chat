@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html>
+<head>
+<title>TRELOKOMIO Chat</title>
+<link rel="stylesheet" href="/static/style.css">
+</head>
+<body>
+
+<div id="wrapper">
+
+<div id="rooms">
+<h3>Rooms</h3>
+<div>#Lobby</div>
+</div>
+
+<div id="chat-area">
+<div id="header">TRELOKOMIO</div>
+<div id="chat-box"></div>
+<div id="input-bar">
+<input id="msg">
+<button onclick="send()">Send</button>
+</div>
+</div>
+
+<div id="users">
+<h3>Online</h3>
+<div id="user-list"></div>
+<div id="admin-panel" style="display:none">
+<button onclick="kick()">Kick</button>
+<button onclick="ban()">Ban</button>
+</div>
+</div>
+
+</div>
+
+<script src="https://cdn.socket.io/4.5.4/socket.io.min.js"></script>
+<script src="/static/chat.js"></script>
+<script>
+const username = "{{ username }}";
+const role = "{{ role }}";
+</script>
+</body>
+</html>
